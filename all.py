@@ -1,1 +1,3 @@
 print(mani)
+
+print(rachana)
